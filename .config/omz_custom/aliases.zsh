@@ -7,6 +7,7 @@ alias nv='nvim'
 alias wm='workmux'
 alias wma='workmux add -A'
 
+alias oc='opencode --auto'
 
 alias nconf='nvim ~/.config/'
 
