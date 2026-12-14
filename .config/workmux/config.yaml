@@ -1,0 +1,16 @@
+nerdfont: true
+merge_strategy: rebase
+agent: opencode
+auto_name:
+  command: "opencode run --archived -m anthropic/claude-haiku-4-5"
+files:
+  copy:
+    - .env
+
+panes:
+  - command: "opencode --auto"
+    focus: true
+  - command: "pnpm i"
+    focus: false
+    split: horizontal
+  
